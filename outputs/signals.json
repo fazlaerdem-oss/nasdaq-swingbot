@@ -1,0 +1,33 @@
+{
+  "scan_date": "2026-02-19",
+  "index": "QQQ",
+  "vix": "^VIX",
+  "count": 5,
+  "signals": [
+    {
+      "symbol": "AAPL",
+      "signal": "BUY",
+      "score": 73.5
+    },
+    {
+      "symbol": "MSFT",
+      "signal": "HOLD",
+      "score": 77.0
+    },
+    {
+      "symbol": "NVDA",
+      "signal": "BUY",
+      "score": 80.5
+    },
+    {
+      "symbol": "AMZN",
+      "signal": "HOLD",
+      "score": 84.0
+    },
+    {
+      "symbol": "META",
+      "signal": "BUY",
+      "score": 87.5
+    }
+  ]
+}
