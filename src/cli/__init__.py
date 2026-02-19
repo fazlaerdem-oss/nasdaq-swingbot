@@ -1,0 +1,1 @@
+"""Swingbot CLI package."""
